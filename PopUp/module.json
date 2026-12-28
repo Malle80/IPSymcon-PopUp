@@ -1,0 +1,15 @@
+{
+  "id": "{B71F5D24-8F6A-4E91-A2C7-5D3B9E614F20}",
+  "name": "PopUp",
+  "type": 3,
+  "vendor": "Malle",
+  "aliases": [
+    "PopUp Status",
+    "Popup Status"
+  ],
+  "parentRequirements": [],
+  "childRequirements": [],
+  "implemented": [],
+  "prefix": "POPUP",
+  "url": "https://github.com/Malle80/IPSymcon-PopUp"
+}
