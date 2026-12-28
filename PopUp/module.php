@@ -11,8 +11,10 @@ class PopUp extends IPSModule
         parent::Create();
 
         foreach (self::PEOPLE as $person) {
-            $this->RegisterVariableString($person . '_PushUpName', $person . '_PushUpName', '', 10 + array_search($person, self::PEOPLE, true) * 2);
-            $this->RegisterVariableBoolean($person . '_PushUpAktiv', $person . '_PushUpAktiv', '~Switch', 11 + array_search($person, self::PEOPLE, true) * 2);
+            $nameIdent = $person . '_PushUpName';
+            $activeIdent = $person . '_PushUpAktiv';
+            $this->RegisterVariableString($nameIdent, $nameIdent, '', 10 + array_search($person, self::PEOPLE, true) * 2);
+            $this->RegisterVariableBoolean($activeIdent, $activeIdent, '~Switch', 11 + array_search($person, self::PEOPLE, true) * 2);
         }
     }
 
@@ -53,7 +55,7 @@ class PopUp extends IPSModule
             return;
         }
 
-        $name = trim($this->GetValue($nameIdent));
+        $name = trim((string)$this->GetValue($nameIdent));
         $this->SetValue($activeIdent, $name !== '');
     }
 }
