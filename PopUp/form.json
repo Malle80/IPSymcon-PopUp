@@ -1,0 +1,13 @@
+{
+  "elements": [
+    {
+      "type": "Label",
+      "caption": "Das Modul erstellt automatisch je drei Variablen für Matthias, Samuel und Bianca."
+    },
+    {
+      "type": "Label",
+      "caption": "Sobald die jeweilige *_PushUpName-Variable einen Text enthält, wird *_PushUpAktiv auf true gesetzt. Ist der Text leer oder enthält nur Leerzeichen, wird die Bool-Variable auf false gesetzt."
+    }
+  ],
+  "actions": []
+}
